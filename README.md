@@ -41,11 +41,11 @@ ia-na-pratica/
 | Parte | Situação |
 |---|---|
 | Estrutura do repositório | ✅ Criada |
-| Fundamentos | 🚧 A escrever |
-| Trilha: analista de sistemas | 🚧 A escrever |
-| Templates | 🚧 A escrever |
-| Glossário | 🚧 A escrever |
-| Versão em inglês | 📋 Planejada |
+| [Fundamentos](fundamentos/README.md) (4 módulos) | 📝 Rascunho: fatos conferidos em fontes oficiais; exercícios ainda por testar |
+| [Trilha: analista de sistemas](trilhas/analista-de-sistemas/README.md) | 🚧 Estrutura e exercícios publicados; registros reais do autor a preencher |
+| [Templates](templates/README.md) (3) | 🧪 Publicados, ainda não testados em situação real |
+| [Glossário](glossario.md) (20 termos) | ✅ Publicado |
+| [Versão em inglês](README.en.md) | 🚧 Apenas apresentação; conteúdo ainda em português |
 | Trilhas de outras profissões | 🤝 Dependem de colaboradores da área |
 
 Este quadro é atualizado conforme o trabalho avança.
